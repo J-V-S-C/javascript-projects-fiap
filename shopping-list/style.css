@@ -1,0 +1,68 @@
+body {
+  background-color: lightslategray;
+  margin-top: 10rem;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  cursor: pointer;
+  height: 100%;
+  padding: 0 1rem;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.25rem;
+}
+
+.shoppingListSection {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 22rem;
+  gap: 3rem;
+}
+
+.addItemSection {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  gap: 0.8rem;
+  height: 3rem
+}
+
+.addItemInput {
+  height: 100%;
+  width: 100%;
+  border-radius: 0.4rem;
+  border: none;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+.addItemButton {
+  background-color: blue;
+}
+
+.removeItemButton {
+  background-color: mediumblue;
+}
+
+.itemListSection {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0.5rem;
+}
+
+.individualItemSection {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: powderblue;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+}

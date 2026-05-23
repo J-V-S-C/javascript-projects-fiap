@@ -1,0 +1,68 @@
+body {
+  background-color: lightslategray;
+}
+
+button {
+  cursor: pointer;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 12rem;
+  margin-left: auto;
+  margin-right: auto
+}
+
+.errorMessage {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: indianred;
+}
+
+.calculator {
+  display: block;
+  background-color: #242124;
+  border-radius: 0.6rem;
+  height: 16rem;
+  padding: 0.8rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.visorSection {
+  display: block;
+  height: 3rem;
+  border-radius: 0.6rem;
+  background-color: lightgreen;
+  border-color: seagreen;
+  border-style: solid;
+
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.keyButtonsSection {
+  display: grid;
+  justify-content: center;
+  gap: 1rem;
+  grid-template-columns: auto auto auto auto;
+}
+
+.calcButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: lightslategrey;
+  border: none;
+
+  border-radius: 0.4rem;
+  width: 2rem;
+  height: 2rem;
+
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+}
